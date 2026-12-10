@@ -1,6 +1,11 @@
 # Publication List
 
 ## First and senior author publications
+- Mitochondrial Codon Analysis and Plotting Environment (MitoCAPE): analysis and visualisation of mitochondrial gene-editing off-targets.
+  (2026 Submitted)
+
+- Mitochondrial Base Editor Analysis Package (MitoBEAP).
+ BMC Bioinformatics (2026) (in press)
 
 - Pathogenic PDE12 variants impair mitochondrial RNA processing causing neonatal mitochondrial disease.
 [EMBO Mol Med (2024)](https://www.embopress.org/doi/full/10.1038/s44321-024-00172-5)
